@@ -78,7 +78,7 @@ const APPS = [
     id: "heart-rate",
     name: "Heart Rate & Blood Sugar",
     desc:
-      "Pulsio measures your heart rate with your phone's camera and flash: place your fingertip on the rear camera and see your pulse, HRV, and estimates of stress, tension, and energy. Log your blood pressure, blood sugar, and weight, follow your steps, and build healthy habits with self-checks and reminders. Your data stays on your device. For general wellness only, not a medical device.",
+      "Heart! measures your heart rate with your phone's camera and flash: place your fingertip on the rear camera and see your pulse, HRV, and estimates of stress, tension, and energy. Log your blood pressure, blood sugar, and weight, follow your steps, and build healthy habits with self-checks and reminders. Your data stays on your device. For general wellness only, not a medical device.",
     image: heartRateImg,
     googlePlayUrl: "https://play.google.com/store/apps/details?id=com.twoarc.heartrate",
     appStoreUrl: "https://apps.apple.com/app/id6842190618",
