@@ -53,7 +53,7 @@
     <strong>Advertising Measurement (Tenjin)</strong>
     <p>The Service Provider may advertise the Application on other platforms and uses Tenjin, a mobile measurement service, to understand which of these advertisements lead people to install and use the Application, and whether the advertising pays for itself. The Tenjin SDK included in the Application may process:</p>
     <ul>
-        <li>your advertising identifier where available (on iOS, Apple's IDFA only if you allow the Application to track; on Android, the Android Advertising ID), the identifier Apple provides for this developer's apps (IDFV) on iOS, and an installation ID created by Tenjin;</li>
+        <li>your advertising identifier where available (on iOS, Apple's IDFA only if you allow the Application to track; on Android, the Android Advertising ID), an identifier shared by this developer's apps on your device (IDFV, provided by Apple, on iOS; App Set ID, provided by Google, on Android), and an installation ID created by Tenjin;</li>
         <li>IP address, device model, operating system version, language, country, and app version;</li>
         <li>information about where the installation came from, such as Apple Search Ads attribution on iOS or the Google Play install referrer on Android;</li>
         <li>app opens and a small number of events: a video was recorded, a video was saved, a trial or subscription was started (the videos themselves are never sent);</li>
@@ -66,7 +66,7 @@
 
     <strong>Purchases and Subscriptions</strong>
     <p>If you subscribe to Ranking Fun Premium, the payment is processed by Apple (App Store) or Google (Google Play), depending on where you subscribe; the Service Provider never receives your payment card details. To confirm whether your subscription is active and to restore it on your devices, the Application uses RevenueCat, which receives your purchase history (the product, purchase and expiry dates and transaction identifiers) together with a random, anonymous user ID created by the Application and the Google Analytics for Firebase app instance ID. This information is used to provide and restore your subscription and to measure how subscriptions perform, including, on iOS, attribution of Apple Search Ads campaigns through Apple&rsquo;s AdServices framework. It is not sold.</p>
-    <p>Where Tenjin is active, RevenueCat also receives your advertising identifier where available, a device identifier (IDFV on iOS, Android device ID on Android), your IP address, and the installation ID created by Tenjin. RevenueCat may send subscription events and their value to Tenjin together with these identifiers, to measure which advertisements lead to subscriptions.</p>
+    <p>Where Tenjin is active, RevenueCat also receives your advertising identifier where available, on iOS the identifier Apple provides for this developer's apps (IDFV), your IP address, and the installation ID created by Tenjin. RevenueCat may send subscription events and their value to Tenjin together with these identifiers, to measure which advertisements lead to subscriptions.</p>
     <br>
 
     <strong>Filter Suggestions</strong>
