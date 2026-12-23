@@ -73,6 +73,7 @@
         <li><strong>Apple Health and Health Connect data</strong> is only read and shown to you. It is not stored by the Application, is never sent to us and is never used for advertising.</li>
         <li><strong>Limited usage data.</strong> To improve the Application we collect usage and error data that contains none of your health values and does not identify you by name.</li>
         <li><strong>Ads.</strong> The free version shows ads from Google AdMob. Where the law requires it, you are asked for consent first. Premium removes ads.</li>
+        <li><strong>Ad measurement.</strong> We use Tenjin to learn which ad led to an install and what the Application earns from ads and purchases. It receives device identifiers, never your health data.</li>
         <li><strong>Purchases</strong> are handled by Apple or Google. We use RevenueCat to check whether Premium is active.</li>
         <li>We do not sell your personal data.</li>
       </ul>
@@ -97,7 +98,7 @@
       <tr><td>Camera and flash</td><td>Measuring your heart rate from your fingertip. The rear camera and flash pick up the small colour changes each heartbeat causes in your fingertip (photoplethysmography). The images are analysed in real time in the device's memory. No photo or video is saved and no image leaves your phone. The Application does not use the microphone.</td></tr>
       <tr><td>Apple Health (iOS) / Health Connect (Android)</td><td>Reading your steps, walking and running distance, and active and resting (basal) energy to show your daily activity. Read only: the Application never writes to Apple Health or Health Connect. See section 3.</td></tr>
       <tr><td>Notifications</td><td>Showing the routine reminders you set up.</td></tr>
-      <tr><td>Tracking (iOS only)</td><td>Asked by iOS (App Tracking Transparency). If you allow it, Google AdMob may use your device's advertising identifier to show more relevant ads. If you do not, the identifier is not available to the Application or to AdMob. See section 6.</td></tr>
+      <tr><td>Tracking (iOS only)</td><td>Asked by iOS (App Tracking Transparency). If you allow it, your device's advertising identifier may be used by Google AdMob to show more relevant ads, and by Tenjin to measure for us which ads bring people to the Application. If you do not, the identifier is not available to the Application, to AdMob or to Tenjin. See section 6.</td></tr>
     </table>
 
     <h2>3. Health data from Apple Health and Health Connect</h2>
@@ -128,21 +129,33 @@
     <p><strong>Never sent:</strong> your measured or entered values (heart rate, heart rate variability, stress, tension and energy, blood pressure, blood sugar, weight, steps), your heart age answers and result, your test answers and results, the names of your routines, the contents of backup files and camera images. Usage data is not linked to your identity, is not used for advertising and is not combined with data from other companies. PostHog stores this data in the European Union on our behalf.</p>
     <p>You can object to this processing at any time by writing to us (section 13). <em>Delete all my data</em> (section 11) also replaces the random identifier with a new one, so that later data cannot be linked to earlier data.</p>
 
-    <h2>6. Advertising (Google AdMob)</h2>
+    <h2>6. Advertising (Google AdMob) and ad measurement (Tenjin)</h2>
     <p>The free version of the Application shows full-screen ads from Google AdMob, for example when the Application opens or returns to the foreground and between some screens. Premium subscribers do not see ads.</p>
     <ul>
       <li><strong>What AdMob collects.</strong> When an ad is requested or shown, Google receives your device's advertising identifier (on iOS only if you allow tracking), your IP address and an approximate location derived from it, information about your device and the Application, ad interactions and diagnostic data. Google uses this to deliver, measure and, where you allow it, personalise ads, and to prevent fraud and abuse.</li>
-      <li><strong>Your health data is never shared with advertisers.</strong> Ad requests contain no information about your measurements, records, tests or routines.</li>
+      <li><strong>Your health data is never shared with advertisers.</strong> Neither ad requests nor the data sent to Tenjin contain your measurements, records, test answers or routines.</li>
       <li><strong>Consent.</strong> In the European Economic Area, the United Kingdom, Switzerland and US states with applicable privacy laws, the Application shows Google's consent and privacy message before ads are loaded. If you do not consent to personalised ads, you may still see non-personalised ads. You can change your choice at any time in <em>Settings → Ad privacy choices</em> (shown where it applies).</li>
       <li><strong>Device settings.</strong> On iOS you can turn tracking on or off in <em>Settings → Privacy &amp; Security → Tracking</em>. On Android you can delete or reset your advertising ID in your device's ad settings (for example <em>Settings → Google → Ads</em>, or <em>Settings → Privacy → Ads</em>).</li>
     </ul>
     <p>Google's use of this data is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. See also <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+    <p><strong>Ad measurement (Tenjin).</strong> We advertise the Application on other platforms. We use <strong>Tenjin</strong> (Tenjin, Inc., United States) to learn which ad led to an install and what the Application earns from ads and purchases. This also applies to Premium subscribers, although they see no ads.</p>
+    <ul>
+      <li><strong>When the Application is opened</strong> or returns to the foreground, Tenjin receives your device's advertising identifier (on iOS only if you allow tracking); identifiers that Tenjin, Apple or Google create for the Application on your device; where the install came from (the Google Play install referrer or Apple Ads attribution information); your IP address; your device's brand, model, operating system, screen size, language, country, time zone, mobile operator and connection type; the Application's version; and the times, number and length of your sessions.</li>
+      <li><strong>When an ad is shown</strong>, Tenjin receives its estimated revenue, currency, format and ad network, and the identifier of the ad unit. Each ad unit belongs to one place in the Application, so it can show that, for example, a record form or the heart age assessment was opened, but not what you entered.</li>
+      <li><strong>When you make a purchase</strong>, RevenueCat (section 7) reports it to Tenjin, including later renewals and refunds, with details such as the product, price, currency and date.</li>
+      <li><strong>Tenjin never receives</strong> the values you measure or enter, your heart age or test answers and results, the names of your routines, data from Apple Health or Health Connect, camera images, your name or your email address.</li>
+      <li><strong>Who else receives this data.</strong> Tenjin acts as our service provider. On our instructions, it reports installs, purchases and ad revenue to the platforms where we advertise, such as Google Ads, Meta and TikTok, so that we can measure and improve our campaigns. They handle this data under their own privacy policies. According to its privacy policy, Tenjin also uses the data to detect ad fraud, to predict revenue and to produce aggregated statistics that do not identify you.</li>
+      <li><strong>Your choice.</strong> In the European Economic Area, the United Kingdom and Switzerland, the Application asks for your permission to store and access information on your device, and Tenjin starts only if you give it. If you withdraw it in <em>Settings → Ad privacy choices</em>, the Application stops sending data to Tenjin and removes the related identifiers from RevenueCat.</li>
+      <li><strong>In all other countries, including Türkiye and the United States,</strong> the Application does not ask for your permission for ad measurement, and Tenjin starts when you open the Application. On iOS, your answer to Apple's tracking question still decides whether Tenjin receives your advertising identifier. Where Google's privacy message is shown in the United States, the choice you make there applies to Google's ads only. To limit ad measurement, use the device settings described above or write to us (section 13).</li>
+    </ul>
+    <p>See also the <a href="https://tenjin.com/privacy/">Tenjin Privacy Policy</a>.</p>
 
     <h2>7. Purchases (Premium)</h2>
     <p>Premium is optional. It is offered as auto-renewing subscriptions and removes ads and unlocks additional features.</p>
     <ul>
       <li>Payments are processed by Apple (App Store) or Google (Google Play). We never receive your payment card details, and the stores do not give us your name or email address.</li>
       <li>We use <strong>RevenueCat</strong> to validate purchases, keep track of whether Premium is active, show subscription screens, restore purchases and let you manage your subscription. RevenueCat receives a random identifier created by the Application; the purchase information reported by the store, such as product, price and currency, purchase, renewal and expiry dates, introductory offer status, transaction identifiers and store country; events about subscription screens (which offer and screen was shown, the Application's language, light or dark mode, the package selected and any error code); and basic technical information (Application version, operating system and device language). Like any internet service, it also sees your device's IP address when the Application connects to it.</li>
+      <li>Where ad measurement is active (section 6), RevenueCat also receives and stores your device's advertising identifier (on iOS only if you allow tracking), on iOS the identifier Apple assigns to our apps on your device, your IP address and the identifier created by Tenjin, so that purchases can be matched to the ad that led to the install.</li>
       <li>After a measurement, the subscription offer may show your measured heart rate. This value is passed to the RevenueCat component on your device only to display it on screen.</li>
       <li>Purchase records are kept for as long as needed to provide Premium and to meet accounting and tax obligations.</li>
     </ul>
@@ -165,6 +178,8 @@
       <li><strong>Google</strong>: ads through AdMob (section 6), and app distribution and payments through Google Play</li>
       <li><strong>Apple</strong>: app distribution and payments through the App Store</li>
       <li><strong>RevenueCat</strong>: purchase validation and subscription management, as our service provider (United States)</li>
+      <li><strong>Tenjin</strong>: ad measurement, as our service provider (United States)</li>
+      <li><strong>The platforms where we advertise</strong>, such as Google Ads, Meta and TikTok: installs, purchases and ad revenue, reported to them by Tenjin on our instructions (section 6)</li>
       <li><strong>GitHub</strong>: hosting of the app status file and of these pages (United States)</li>
       <li><strong>Proton</strong>: our email provider (Switzerland)</li>
     </ul>
@@ -177,15 +192,16 @@
       <li><strong>Data on your device</strong> stays until you delete it. You can delete individual heart rate measurements and blood pressure readings from their history. <em>Settings → Delete all my data</em> deletes all your measurements, records, routines and settings, cancels scheduled reminders, clears the widget and resets the usage-data identifier. The Application then starts from the beginning. Uninstalling the Application also removes its data from the device. Backup files you saved elsewhere and your phone's own backups are not affected; delete them where they are stored.</li>
       <li><strong>Usage events and error reports</strong> are kept for no longer than 24 months and are then deleted.</li>
       <li><strong>Advertising data</strong> is kept by Google under its own policies.</li>
-      <li><strong>Purchase records:</strong> see section 7. Deleting your data in the Application does not cancel a subscription or remove purchases from your store account. You can get Premium back with "Restore purchases".</li>
+      <li><strong>Ad measurement data:</strong> according to Tenjin's privacy policy, individual events are kept for up to 180 days, and attribution and subscription records for up to 24 months.</li>
+      <li><strong>Purchase records:</strong> see section 7. Deleting your data in the Application does not cancel a subscription, remove purchases from your store account or delete the data held by RevenueCat and Tenjin. To have that data deleted, write to us (section 13). You can get Premium back with "Restore purchases".</li>
       <li><strong>Support emails</strong> are kept as long as needed to handle your request, unless you ask us to delete them sooner.</li>
     </ul>
 
     <h2>12. Legal bases</h2>
     <p>Where the EU or UK General Data Protection Regulation (GDPR) or the Turkish Personal Data Protection Law No. 6698 (KVKK) applies, we rely on:</p>
     <ul>
-      <li><strong>legitimate interests</strong> (GDPR Art. 6(1)(f); KVKK Art. 5(2)(f)) for usage data and error reports, which we use to keep the Application working and to improve it, for the app status file and for replying to your messages;</li>
-      <li><strong>consent</strong> (GDPR Art. 6(1)(a); KVKK Art. 5(1)) for personalised ads and tracking where the law requires consent. You can withdraw it at any time as described in section 6;</li>
+      <li><strong>legitimate interests</strong> (GDPR Art. 6(1)(f); KVKK Art. 5(2)(f)) for usage data and error reports, which we use to keep the Application working and to improve it, for the app status file, for replying to your messages and for ad measurement in the countries where the Application does not ask for your permission (section 6);</li>
+      <li><strong>consent</strong> (GDPR Art. 6(1)(a); KVKK Art. 5(1)) for personalised ads and tracking where the law requires consent, and for ad measurement in the European Economic Area, the United Kingdom and Switzerland. You can withdraw it at any time as described in section 6;</li>
       <li><strong>performance of a contract</strong> (GDPR Art. 6(1)(b); KVKK Art. 5(2)(c)) for purchases and Premium;</li>
       <li><strong>legal obligations</strong> (GDPR Art. 6(1)(c); KVKK Art. 5(2)(ç)) for keeping purchase records and answering lawful requests.</li>
     </ul>
@@ -193,8 +209,8 @@
 
     <h2>13. Your rights</h2>
     <p>Depending on where you live, you have the right to access your personal data, have it corrected or deleted, restrict or object to its processing, receive a portable copy and withdraw consent. You can also lodge a complaint with a data protection authority (in Türkiye, the Personal Data Protection Authority; in the EU, the authority of your country). Under KVKK Article 11 you may also ask whether your data is processed, for what purpose and to whom it is transferred, and claim compensation for damage caused by unlawful processing.</p>
-    <p><strong>US state privacy rights.</strong> If you live in California or another US state with a privacy law: we do not sell personal information. If you allow personalised ads, Google's use of your advertising identifier may be considered "sharing" for cross-context behavioural advertising under some of these laws. You can opt out at any time in <em>Settings → Ad privacy choices</em> or through your device settings (section 6). We do not collect your health data on our servers.</p>
-    <p>To exercise a right, write to <a href="mailto:twoarc@proton.me">twoarc@proton.me</a>. We reply within 30 days, free of charge. Because the Application has no accounts and the data we receive does not include your name or contact details, we usually cannot tell which data belongs to you. We may therefore ask for information that helps us find it, such as the order number of a purchase shown on your store receipt. Usage data that cannot be linked to you is deleted at the end of its retention period. Your health records are on your device, where you can delete them yourself at any time (section 11).</p>
+    <p><strong>US state privacy rights.</strong> If you live in California or another US state with a privacy law: we do not sell personal information. If you allow personalised ads, Google's use of your advertising identifier may be considered "sharing" for cross-context behavioural advertising under some of these laws. You can opt out at any time in <em>Settings → Ad privacy choices</em> or through your device settings (section 6). Reporting installs and purchases to the platforms where we advertise may also be considered "sharing". You can opt out of it through your device settings or by writing to us. We do not collect your health data on our servers.</p>
+    <p>To exercise a right, write to <a href="mailto:twoarc@proton.me">twoarc@proton.me</a>. We reply within 30 days, free of charge. Because the Application has no accounts and the data we receive does not include your name or contact details, we usually cannot tell which data belongs to you. We may therefore ask for information that helps us find it, such as the order number of a purchase shown on your store receipt or your device's advertising identifier. Usage data that cannot be linked to you is deleted at the end of its retention period. Your health records are on your device, where you can delete them yourself at any time (section 11).</p>
 
     <h2>14. Children</h2>
     <p>The Application is intended for people aged 16 and over. It is not directed at children, and we do not knowingly collect personal data from anyone under 16. If you believe a child has provided us with personal data, please contact us at <a href="mailto:twoarc@proton.me">twoarc@proton.me</a> and we will delete it.</p>
@@ -232,6 +248,7 @@
         <li><strong>Apple Sağlık ve Health Connect verileri</strong> yalnız okunur ve size gösterilir. Uygulama bunları saklamaz, bize hiç gönderilmez ve reklam için asla kullanılmaz.</li>
         <li><strong>Sınırlı kullanım verisi.</strong> Uygulamayı geliştirmek için, hiçbir sağlık değerinizi içermeyen ve sizi adınızla tanımlamayan kullanım ve hata verileri toplarız.</li>
         <li><strong>Reklamlar.</strong> Ücretsiz sürüm Google AdMob reklamları gösterir. Kanunun gerektirdiği yerlerde önce onayınız istenir. Premium reklamları kaldırır.</li>
+        <li><strong>Reklam ölçümü.</strong> Bir yüklemenin hangi reklamdan geldiğini ve Uygulamanın reklam ve satın almalardan ne kazandığını öğrenmek için Tenjin kullanırız. Tenjin cihaz kimliklerini alır, sağlık verilerinizi asla almaz.</li>
         <li><strong>Satın almaları</strong> Apple ya da Google işler. Premium'un açık olup olmadığını RevenueCat ile kontrol ederiz.</li>
         <li>Kişisel verilerinizi satmayız.</li>
       </ul>
@@ -256,7 +273,7 @@
       <tr><td>Kamera ve flaş</td><td>Parmak ucunuzdan nabzınızı ölçmek. Arka kamera ve flaş, her kalp atışının parmak ucunuzda yol açtığı küçük renk değişimlerini algılar (fotopletismografi). Görüntüler anlık olarak cihazın belleğinde çözümlenir. Fotoğraf ya da video kaydedilmez, hiçbir görüntü telefonunuzdan çıkmaz. Uygulama mikrofonu kullanmaz.</td></tr>
       <tr><td>Apple Sağlık (iOS) / Health Connect (Android)</td><td>Günlük hareketinizi göstermek için adımlarınızı, yürüme ve koşu mesafenizi, aktif ve dinlenme (bazal) enerjinizi okumak. Yalnız okuma: Uygulama Apple Sağlık'a ya da Health Connect'e hiçbir şey yazmaz. Bkz. 3. bölüm.</td></tr>
       <tr><td>Bildirimler</td><td>Kurduğunuz rutin hatırlatmalarını göstermek.</td></tr>
-      <tr><td>İzleme (yalnız iOS)</td><td>iOS tarafından sorulur (Uygulama İzleme Şeffaflığı). İzin verirseniz Google AdMob, size daha ilgili reklamlar göstermek için cihazınızın reklam kimliğini kullanabilir. İzin vermezseniz bu kimlik Uygulamaya da AdMob'a da verilmez. Bkz. 6. bölüm.</td></tr>
+      <tr><td>İzleme (yalnız iOS)</td><td>iOS tarafından sorulur (Uygulama İzleme Şeffaflığı). İzin verirseniz cihazınızın reklam kimliğini Google AdMob size daha ilgili reklamlar göstermek için, Tenjin ise hangi reklamların Uygulamaya kullanıcı getirdiğini bizim için ölçmek üzere kullanabilir. İzin vermezseniz bu kimlik Uygulamaya da AdMob'a da Tenjin'e de verilmez. Bkz. 6. bölüm.</td></tr>
     </table>
 
     <h2>3. Apple Sağlık ve Health Connect verileri</h2>
@@ -287,21 +304,33 @@
     <p><strong>Asla gönderilmeyenler:</strong> ölçtüğünüz ya da girdiğiniz değerler (nabız, kalp atış hızı değişkenliği, stres, gerginlik ve enerji, tansiyon, kan şekeri, kilo, adım), kalp yaşı cevaplarınız ve sonucunuz, test cevaplarınız ve sonuçlarınız, rutinlerinizin adları, yedek dosyalarının içeriği ve kamera görüntüleri. Kullanım verileri kimliğinizle ilişkilendirilmez, reklam için kullanılmaz ve başka şirketlerin verileriyle birleştirilmez. PostHog bu verileri bizim adımıza Avrupa Birliği'nde saklar.</p>
     <p>Bu işlemeye istediğiniz zaman bize yazarak itiraz edebilirsiniz (13. bölüm). <em>Tüm verilerimi sil</em> (11. bölüm) de rastgele kimliği yenisiyle değiştirir; böylece sonraki veriler öncekilerle ilişkilendirilemez.</p>
 
-    <h2>6. Reklamlar (Google AdMob)</h2>
+    <h2>6. Reklamlar (Google AdMob) ve reklam ölçümü (Tenjin)</h2>
     <p>Uygulamanın ücretsiz sürümü Google AdMob'un tam ekran reklamlarını gösterir; örneğin Uygulama açıldığında ya da ön plana döndüğünde ve bazı ekranlar arasında. Premium aboneler reklam görmez.</p>
     <ul>
       <li><strong>AdMob'un topladıkları.</strong> Bir reklam istendiğinde ya da gösterildiğinde Google; cihazınızın reklam kimliğini (iOS'ta yalnız izlemeye izin verdiyseniz), IP adresinizi ve ondan çıkarılan yaklaşık konumu, cihazınız ve Uygulama hakkındaki bilgileri, reklam etkileşimlerini ve tanılama verilerini alır. Google bunları reklamları sunmak, ölçmek ve izin verdiğiniz ölçüde kişiselleştirmek ile sahtekârlık ve kötüye kullanımı önlemek için kullanır.</li>
-      <li><strong>Sağlık verileriniz reklamverenlerle asla paylaşılmaz.</strong> Reklam istekleri ölçümleriniz, kayıtlarınız, testleriniz ya da rutinleriniz hakkında hiçbir bilgi içermez.</li>
+      <li><strong>Sağlık verileriniz reklamverenlerle asla paylaşılmaz.</strong> Ne reklam istekleri ne de Tenjin'e gönderilen veriler ölçümlerinizi, kayıtlarınızı, test cevaplarınızı ya da rutinlerinizi içerir.</li>
       <li><strong>Onay.</strong> Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta, İsviçre'de ve ilgili gizlilik yasaları bulunan ABD eyaletlerinde Uygulama, reklamlar yüklenmeden önce Google'ın onay ve gizlilik mesajını gösterir. Kişiselleştirilmiş reklamlara onay vermezseniz kişiselleştirilmemiş reklamlar görmeye devam edebilirsiniz. Seçiminizi istediğiniz zaman <em>Ayarlar → Reklam gizlilik seçenekleri</em>'nden değiştirebilirsiniz (geçerli olduğu yerlerde gösterilir).</li>
       <li><strong>Cihaz ayarları.</strong> iOS'ta izlemeyi <em>Ayarlar → Gizlilik ve Güvenlik → İzleme</em>'den açıp kapatabilirsiniz. Android'de reklam kimliğinizi cihazınızın reklam ayarlarından (örneğin <em>Ayarlar → Google → Reklamlar</em> ya da <em>Ayarlar → Gizlilik → Reklamlar</em>) silebilir ya da sıfırlayabilirsiniz.</li>
     </ul>
     <p>Google'ın bu verileri kullanımı <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>'na tabidir. Ayrıca bkz. <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google'ın, hizmetlerini kullanan site veya uygulamalardan gelen bilgileri nasıl kullandığı</a>.</p>
+    <p><strong>Reklam ölçümü (Tenjin).</strong> Uygulamanın reklamını başka platformlarda yaparız. Bir yüklemenin hangi reklamdan geldiğini ve Uygulamanın reklam ve satın almalardan ne kazandığını öğrenmek için <strong>Tenjin</strong> (Tenjin, Inc., ABD) kullanırız. Bu, reklam görmeseler de Premium aboneler için de geçerlidir.</p>
+    <ul>
+      <li><strong>Uygulama açıldığında</strong> ya da ön plana döndüğünde Tenjin şunları alır: cihazınızın reklam kimliği (iOS'ta yalnız izlemeye izin verdiyseniz); Tenjin'in, Apple'ın ya da Google'ın cihazınızdaki Uygulama için oluşturduğu kimlikler; yüklemenin nereden geldiği (Google Play yükleme yönlendiricisi ya da Apple Ads ilişkilendirme bilgisi); IP adresiniz; cihazınızın markası, modeli, işletim sistemi, ekran boyutu, dili, ülkesi, saat dilimi, mobil operatörü ve bağlantı türü; Uygulamanın sürümü; oturumlarınızın zamanı, sayısı ve süresi.</li>
+      <li><strong>Bir reklam gösterildiğinde</strong> Tenjin reklamın tahmini gelirini, para birimini, biçimini, reklam ağını ve reklam biriminin kimliğini alır. Her reklam birimi Uygulamadaki belirli bir yere aittir; bu yüzden örneğin bir kayıt formunun ya da kalp yaşı değerlendirmesinin açıldığını gösterebilir, ama ne girdiğinizi göstermez.</li>
+      <li><strong>Satın alma yaptığınızda</strong> RevenueCat (7. bölüm) bunu, sonraki yenilemeler ve iadelerle birlikte Tenjin'e bildirir; ürün, fiyat, para birimi ve tarih gibi ayrıntılar da iletilir.</li>
+      <li><strong>Tenjin'in asla almadıkları:</strong> ölçtüğünüz ya da girdiğiniz değerler, kalp yaşı ve test cevaplarınız ile sonuçlarınız, rutinlerinizin adları, Apple Sağlık ve Health Connect verileri, kamera görüntüleri, adınız ve e-posta adresiniz.</li>
+      <li><strong>Bu verileri başka kimler alır.</strong> Tenjin hizmet sağlayıcımız olarak hareket eder. Kampanyalarımızı ölçüp iyileştirebilmemiz için yüklemeleri, satın almaları ve reklam gelirini bizim talimatımızla reklam verdiğimiz platformlara (Google Ads, Meta ve TikTok gibi) bildirir. Bu platformlar verileri kendi gizlilik politikalarına göre işler. Tenjin, kendi gizlilik politikasına göre verileri ayrıca reklam sahtekârlığını saptamak, gelir tahmini yapmak ve sizi tanımlamayan toplu istatistikler üretmek için kullanır.</li>
+      <li><strong>Seçiminiz.</strong> Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta ve İsviçre'de Uygulama, cihazınızda bilgi saklamak ve cihazınızdaki bilgilere erişmek için izninizi ister; Tenjin yalnız izin verirseniz başlar. İzninizi <em>Ayarlar → Reklam gizlilik seçenekleri</em>'nden geri alırsanız Uygulama Tenjin'e veri göndermeyi durdurur ve ilgili kimlikleri RevenueCat'ten kaldırır.</li>
+      <li><strong>Türkiye ve ABD dahil diğer bütün ülkelerde</strong> Uygulama reklam ölçümü için izninizi istemez; Tenjin Uygulamayı açtığınızda başlar. iOS'ta Tenjin'in reklam kimliğinizi alıp almayacağını yine Apple'ın izleme sorusuna verdiğiniz cevap belirler. ABD'de Google'ın gizlilik mesajının gösterildiği yerlerde orada yaptığınız seçim yalnız Google'ın reklamları için geçerlidir. Reklam ölçümünü sınırlamak için yukarıda anlatılan cihaz ayarlarını kullanın ya da bize yazın (13. bölüm).</li>
+    </ul>
+    <p>Ayrıca bkz. <a href="https://tenjin.com/tr/privacy/">Tenjin Gizlilik Politikası</a>.</p>
 
     <h2>7. Satın almalar (Premium)</h2>
     <p>Premium isteğe bağlıdır. Otomatik yenilenen abonelikler olarak sunulur; reklamları kaldırır ve ek özelliklerin kilidini açar.</p>
     <ul>
       <li>Ödemeleri Apple (App Store) ya da Google (Google Play) işler. Ödeme kartı bilgilerinizi hiçbir zaman almayız; mağazalar da bize adınızı ya da e-posta adresinizi vermez.</li>
       <li>Satın almaları doğrulamak, Premium'un açık olup olmadığını izlemek, abonelik ekranlarını göstermek, satın almaları geri yüklemek ve aboneliğinizi yönetebilmenizi sağlamak için <strong>RevenueCat</strong> kullanırız. RevenueCat şunları alır: Uygulamanın oluşturduğu rastgele bir kimlik; mağazanın bildirdiği satın alma bilgileri (ürün, fiyat ve para birimi, satın alma, yenilenme ve bitiş tarihleri, tanıtım teklifi durumu, işlem kimlikleri ve mağaza ülkesi gibi); abonelik ekranlarıyla ilgili olaylar (hangi teklifin ve ekranın gösterildiği, Uygulamanın dili, açık ya da koyu mod, seçilen paket ve varsa hata kodu); ve temel teknik bilgiler (Uygulama sürümü, işletim sistemi ve cihaz dili). Her internet hizmeti gibi, Uygulama ona bağlandığında cihazınızın IP adresini de görür.</li>
+      <li>Reklam ölçümünün etkin olduğu durumlarda (6. bölüm) RevenueCat ayrıca cihazınızın reklam kimliğini (iOS'ta yalnız izlemeye izin verdiyseniz), iOS'ta Apple'ın cihazınızda uygulamalarımıza verdiği kimliği, IP adresinizi ve Tenjin'in oluşturduğu kimliği alır ve saklar; böylece satın almalar, yüklemeyi getiren reklamla eşleştirilebilir.</li>
       <li>Bir ölçümden sonra abonelik teklifi ölçtüğünüz nabzı gösterebilir. Bu değer, yalnız ekranda göstermek için cihazınızdaki RevenueCat bileşenine verilir.</li>
       <li>Satın alma kayıtları, Premium'u sunmak ve muhasebe ile vergi yükümlülüklerini yerine getirmek için gerektiği sürece saklanır.</li>
     </ul>
@@ -324,6 +353,8 @@
       <li><strong>Google</strong>: AdMob ile reklamlar (6. bölüm), Google Play ile uygulama dağıtımı ve ödemeler</li>
       <li><strong>Apple</strong>: App Store ile uygulama dağıtımı ve ödemeler</li>
       <li><strong>RevenueCat</strong>: hizmet sağlayıcımız olarak satın alma doğrulama ve abonelik yönetimi (ABD)</li>
+      <li><strong>Tenjin</strong>: hizmet sağlayıcımız olarak reklam ölçümü (ABD)</li>
+      <li><strong>Reklam verdiğimiz platformlar</strong> (Google Ads, Meta ve TikTok gibi): Tenjin'in bizim talimatımızla bildirdiği yüklemeler, satın almalar ve reklam geliri (6. bölüm)</li>
       <li><strong>GitHub</strong>: uygulama durum dosyasının ve bu sayfaların barındırılması (ABD)</li>
       <li><strong>Proton</strong>: e-posta sağlayıcımız (İsviçre)</li>
     </ul>
@@ -336,15 +367,16 @@
       <li><strong>Cihazınızdaki veriler</strong>, siz silene kadar kalır. Tek tek nabız ölçümlerini ve tansiyon kayıtlarını geçmişlerinden silebilirsiniz. <em>Ayarlar → Tüm verilerimi sil</em>; bütün ölçümlerinizi, kayıtlarınızı, rutinlerinizi ve ayarlarınızı siler, planlanmış hatırlatmaları iptal eder, widget'ı temizler ve kullanım verisi kimliğini sıfırlar. Ardından Uygulama baştan başlar. Uygulamayı kaldırmak da verilerini cihazdan siler. Başka bir yere kaydettiğiniz yedek dosyaları ve telefonunuzun kendi yedekleri bundan etkilenmez; onları saklandıkları yerden silin.</li>
       <li><strong>Kullanım olayları ve hata raporları</strong> en fazla 24 ay saklanır, sonra silinir.</li>
       <li><strong>Reklam verileri</strong> Google tarafından kendi politikalarına göre saklanır.</li>
-      <li><strong>Satın alma kayıtları:</strong> bkz. 7. bölüm. Uygulamadaki verilerinizi silmek aboneliği iptal etmez ve mağaza hesabınızdaki satın almaları kaldırmaz. Premium'u "Satın almaları geri yükle" ile geri alabilirsiniz.</li>
+      <li><strong>Reklam ölçümü verileri:</strong> Tenjin'in gizlilik politikasına göre tek tek olaylar en fazla 180 gün, ilişkilendirme ve abonelik kayıtları en fazla 24 ay saklanır.</li>
+      <li><strong>Satın alma kayıtları:</strong> bkz. 7. bölüm. Uygulamadaki verilerinizi silmek aboneliği iptal etmez, mağaza hesabınızdaki satın almaları kaldırmaz ve RevenueCat ile Tenjin'deki verileri silmez. O verilerin silinmesi için bize yazın (13. bölüm). Premium'u "Satın almaları geri yükle" ile geri alabilirsiniz.</li>
       <li><strong>Destek e-postaları</strong>, daha önce silmemizi istemediğiniz sürece talebinizi karşılamak için gerektiği kadar saklanır.</li>
     </ul>
 
     <h2>12. Hukuki sebepler</h2>
     <p>AB ya da Birleşik Krallık Genel Veri Koruma Tüzüğü (GDPR) veya 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) uygulandığında şu hukuki sebeplere dayanırız:</p>
     <ul>
-      <li>Uygulamanın çalışmasını sürdürmek ve onu geliştirmek için kullandığımız kullanım verileri ve hata raporları, uygulama durum dosyası ve mesajlarınıza yanıt vermek için <strong>meşru menfaat</strong> (GDPR md. 6(1)(f); KVKK md. 5(2)(f));</li>
-      <li>kanunun onay gerektirdiği yerlerde kişiselleştirilmiş reklamlar ve izleme için <strong>açık rıza</strong> (GDPR md. 6(1)(a); KVKK md. 5(1)). Rızanızı 6. bölümde anlatıldığı gibi istediğiniz zaman geri alabilirsiniz;</li>
+      <li>Uygulamanın çalışmasını sürdürmek ve onu geliştirmek için kullandığımız kullanım verileri ve hata raporları, uygulama durum dosyası, mesajlarınıza yanıt vermek ve Uygulamanın izninizi istemediği ülkelerde reklam ölçümü (6. bölüm) için <strong>meşru menfaat</strong> (GDPR md. 6(1)(f); KVKK md. 5(2)(f));</li>
+      <li>kanunun onay gerektirdiği yerlerde kişiselleştirilmiş reklamlar ve izleme; Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta ve İsviçre'de reklam ölçümü için <strong>açık rıza</strong> (GDPR md. 6(1)(a); KVKK md. 5(1)). Rızanızı 6. bölümde anlatıldığı gibi istediğiniz zaman geri alabilirsiniz;</li>
       <li>satın almalar ve Premium için <strong>sözleşmenin ifası</strong> (GDPR md. 6(1)(b); KVKK md. 5(2)(c));</li>
       <li>satın alma kayıtlarını saklamak ve hukuka uygun taleplere yanıt vermek için <strong>hukuki yükümlülük</strong> (GDPR md. 6(1)(c); KVKK md. 5(2)(ç)).</li>
     </ul>
@@ -352,8 +384,8 @@
 
     <h2>13. Haklarınız</h2>
     <p>Yaşadığınız yere bağlı olarak kişisel verilerinize erişme, düzeltilmesini ya da silinmesini isteme, işlenmesini kısıtlama ya da işlenmesine itiraz etme, taşınabilir bir kopyasını alma ve rızanızı geri alma haklarına sahipsiniz. Bir veri koruma otoritesine de şikâyette bulunabilirsiniz (Türkiye'de Kişisel Verileri Koruma Kurumu; AB'de ülkenizin otoritesi). KVKK'nın 11. maddesi uyarınca ayrıca verilerinizin işlenip işlenmediğini, hangi amaçla işlendiğini ve kimlere aktarıldığını sorabilir, kanuna aykırı işleme nedeniyle uğradığınız zararın giderilmesini talep edebilirsiniz.</p>
-    <p><strong>ABD eyaletlerindeki gizlilik hakları.</strong> Kaliforniya'da ya da gizlilik yasası bulunan başka bir ABD eyaletinde yaşıyorsanız: kişisel bilgileri satmayız. Kişiselleştirilmiş reklamlara izin verirseniz Google'ın reklam kimliğinizi kullanması, bu yasaların bazılarına göre bağlamlar arası davranışsal reklamcılık için "paylaşım" sayılabilir. Bundan istediğiniz zaman <em>Ayarlar → Reklam gizlilik seçenekleri</em>'nden ya da cihaz ayarlarınızdan (6. bölüm) vazgeçebilirsiniz. Sağlık verilerinizi sunucularımızda toplamayız.</p>
-    <p>Bir hakkınızı kullanmak için <a href="mailto:twoarc@proton.me">twoarc@proton.me</a> adresine yazın. 30 gün içinde, ücretsiz olarak yanıt veririz. Uygulamada hesap olmadığı ve aldığımız veriler adınızı ya da iletişim bilgilerinizi içermediği için hangi verilerin size ait olduğunu çoğu zaman bilemeyiz. Bu yüzden onları bulmamıza yardımcı olacak bir bilgi (örneğin mağaza makbuzunuzdaki satın alma sipariş numarası) isteyebiliriz. Sizinle ilişkilendirilemeyen kullanım verileri saklama süresinin sonunda silinir. Sağlık kayıtlarınız cihazınızdadır; onları istediğiniz zaman kendiniz silebilirsiniz (11. bölüm).</p>
+    <p><strong>ABD eyaletlerindeki gizlilik hakları.</strong> Kaliforniya'da ya da gizlilik yasası bulunan başka bir ABD eyaletinde yaşıyorsanız: kişisel bilgileri satmayız. Kişiselleştirilmiş reklamlara izin verirseniz Google'ın reklam kimliğinizi kullanması, bu yasaların bazılarına göre bağlamlar arası davranışsal reklamcılık için "paylaşım" sayılabilir. Bundan istediğiniz zaman <em>Ayarlar → Reklam gizlilik seçenekleri</em>'nden ya da cihaz ayarlarınızdan (6. bölüm) vazgeçebilirsiniz. Yüklemelerin ve satın almaların reklam verdiğimiz platformlara bildirilmesi de "paylaşım" sayılabilir. Bundan cihaz ayarlarınızdan ya da bize yazarak vazgeçebilirsiniz. Sağlık verilerinizi sunucularımızda toplamayız.</p>
+    <p>Bir hakkınızı kullanmak için <a href="mailto:twoarc@proton.me">twoarc@proton.me</a> adresine yazın. 30 gün içinde, ücretsiz olarak yanıt veririz. Uygulamada hesap olmadığı ve aldığımız veriler adınızı ya da iletişim bilgilerinizi içermediği için hangi verilerin size ait olduğunu çoğu zaman bilemeyiz. Bu yüzden onları bulmamıza yardımcı olacak bir bilgi (örneğin mağaza makbuzunuzdaki satın alma sipariş numarası ya da cihazınızın reklam kimliği) isteyebiliriz. Sizinle ilişkilendirilemeyen kullanım verileri saklama süresinin sonunda silinir. Sağlık kayıtlarınız cihazınızdadır; onları istediğiniz zaman kendiniz silebilirsiniz (11. bölüm).</p>
 
     <h2>14. Çocuklar</h2>
     <p>Uygulama 16 yaş ve üzeri kişiler için tasarlanmıştır. Çocuklara yönelik değildir; 16 yaşından küçüklerden bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri verdiğini düşünüyorsanız lütfen <a href="mailto:twoarc@proton.me">twoarc@proton.me</a> adresinden bize ulaşın; bu verileri sileriz.</p>
