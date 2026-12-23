@@ -120,7 +120,7 @@
 
       <p class="meta">
         <strong>Ranking Filter: Fun Challenge</strong><br />
-        Last updated: November 9, 2026
+        Last updated: December 23, 2026
       </p>
 
       <p>
@@ -141,10 +141,11 @@
         to provide your name, email address, phone number, or similar direct
         profile information. However, the Application uses Google AdMob
         (together with the advertising networks it works with, listed in
-        section 3) and Firebase Analytics, which may process certain device, identifier,
-        advertising, diagnostic, and app-usage information, and RevenueCat,
-        which processes purchase information if you subscribe, as described
-        below.
+        section 3), Firebase Analytics, and Tenjin, which measures how our own
+        advertising performs. These services may process certain device,
+        identifier, advertising, diagnostic, and app-usage information. The
+        Application also uses RevenueCat, which processes purchase information
+        if you subscribe, as described below.
       </div>
 
       <h2>1. Information We Process</h2>
@@ -211,11 +212,11 @@
       <h3>1.5 Device, usage, and technical information</h3>
 
       <p>
-        Through Firebase Analytics, Google Mobile Ads SDK, and related Google
-        services, certain information may be collected or processed
-        automatically. Depending on your device, operating system, app version,
-        region, consent choices, and the advertising or analytics features in
-        use, this may include:
+        Through Firebase Analytics, Google Mobile Ads SDK, related Google
+        services, and the Tenjin SDK, certain information may be collected or
+        processed automatically. Depending on your device, operating system,
+        app version, region, consent choices, and the advertising or analytics
+        features in use, this may include:
       </p>
 
       <ul>
@@ -233,12 +234,19 @@
         </li>
         <li>
           app interactions and usage information, such as app opens, sessions,
-          filter selections, completed filters, share-button taps, and
-          navigation-related events;
+          filter selections, completed filters, recorded and saved videos (the
+          fact that it happened, never the video itself), share-button taps,
+          and navigation-related events;
         </li>
         <li>
           advertising information, including ad requests, impressions, ad
-          performance, and interactions with advertisements;
+          performance, the revenue an advertisement generated, and interactions
+          with advertisements;
+        </li>
+        <li>
+          installation information, such as the Google Play install referrer,
+          which can show that you installed the Application after seeing or
+          tapping one of our advertisements;
         </li>
         <li>
           diagnostic information related to application and SDK performance,
@@ -281,6 +289,10 @@
           interactions;
         </li>
         <li>serve, measure, limit, personalize, or troubleshoot advertising;</li>
+        <li>
+          measure which of our own advertisements lead to installations, app
+          use, and subscriptions;
+        </li>
         <li>
           detect abuse, fraud, technical problems, and security incidents;
         </li>
@@ -332,7 +344,9 @@
         separate controls for advertising identifiers and ad personalization.
       </p>
 
-      <h2>4. Firebase Analytics</h2>
+      <h2>4. Analytics and Advertising Measurement</h2>
+
+      <h3>4.1 Firebase Analytics</h3>
 
       <p>
         The Application uses Google Firebase Analytics to understand how the
@@ -350,6 +364,52 @@
         information.
       </p>
 
+      <h3>4.2 Tenjin</h3>
+
+      <p>
+        We may advertise the Application on other platforms. We use Tenjin, a
+        mobile measurement service, to understand which of these
+        advertisements lead people to install and use the Application, and
+        whether our advertising pays for itself. The Tenjin SDK included in the
+        Application may process:
+      </p>
+
+      <ul>
+        <li>
+          your advertising identifier, where available, and an installation ID
+          created by Tenjin;
+        </li>
+        <li>
+          IP address, device model, operating system version, language, country,
+          and app version;
+        </li>
+        <li>the Google Play install referrer;</li>
+        <li>
+          app opens and a small number of events: a video was recorded, a video
+          was saved, a trial or subscription was started;
+        </li>
+        <li>
+          the advertisements shown in the Application and the revenue they
+          generated.
+        </li>
+      </ul>
+
+      <p>
+        Tenjin processes this information on our behalf. To match an
+        installation with an advertisement, Tenjin may exchange information
+        such as the advertising identifier and the events above with the
+        advertising platforms on which we promote the Application. Those
+        platforms process it under their own privacy policies.
+      </p>
+
+      <p>
+        Tenjin starts only after the consent step described in section 3. Where
+        your consent is required and you refuse it, the Application does not
+        start Tenjin. If you withdraw your consent later under
+        <strong>Privacy Choices</strong>, the Application stops sending
+        information to Tenjin.
+      </p>
+
       <h2>5. Purchases and Subscriptions</h2>
 
       <p>
@@ -360,12 +420,17 @@
         history (the product, purchase and expiry dates, and purchase tokens or
         transaction identifiers) together with a random, anonymous user ID
         created by the Application and the Firebase Analytics app instance ID.
+        Where Tenjin is active (see section 4.2), RevenueCat also receives your
+        advertising identifier, where available, your Android device ID, your
+        IP address, and the installation ID created by Tenjin.
       </p>
 
       <p>
-        This information is used to provide and restore your subscription and
-        to measure how subscriptions perform. It is not sold and is not used to
-        track you across other companies’ apps or websites. You can manage or
+        This information is used to provide and restore your subscription, to
+        measure how subscriptions perform, and to measure which of our
+        advertisements lead to subscriptions. For that last purpose, RevenueCat
+        may send subscription events and their value to Tenjin together with
+        these identifiers. We do not sell this information. You can manage or
         cancel your subscription in the Google Play Store app under Payments
         &amp; subscriptions → Subscriptions.
       </p>
@@ -492,6 +557,17 @@
 
         <li>
           <a
+            href="https://tenjin.com/privacy/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Tenjin Privacy Policy
+          </a>
+          — measurement of our own advertising.
+        </li>
+
+        <li>
+          <a
             href="https://www.cloudflare.com/privacypolicy/"
             target="_blank"
             rel="noopener noreferrer"
@@ -516,10 +592,10 @@
       </p>
 
       <p>
-        Information processed by Google AdMob, Firebase Analytics, RevenueCat, Cloudflare,
-        or other third-party providers may be retained according to their
-        applicable policies, service configurations, legal obligations, fraud
-        prevention needs, and data retention practices.
+        Information processed by Google AdMob, Firebase Analytics, Tenjin,
+        RevenueCat, Cloudflare, or other third-party providers may be retained
+        according to their applicable policies, service configurations, legal
+        obligations, fraud prevention needs, and data retention practices.
       </p>
 
       <p>
@@ -542,7 +618,7 @@
       <ul>
         <li>
           use the Application’s available privacy settings to revisit ad privacy
-          choices where offered;
+          choices where offered; these choices also apply to Tenjin;
         </li>
         <li>
           manage advertising identifier and ad personalization settings through
@@ -562,7 +638,7 @@
       </ul>
 
       <p>
-        Some data handled by Google, Cloudflare, or other independent providers
+        Some data handled by Google, Tenjin, Cloudflare, or other providers
         may need to be managed directly through those providers under their own
         policies and controls.
       </p>
@@ -570,8 +646,9 @@
       <h2>10. International Data Transfers</h2>
 
       <p>
-        Our service providers, including Google and Cloudflare, may process
-        information in countries other than the country where you live. Those
+        Our service providers, including Google, Tenjin, and Cloudflare, may
+        process information in countries other than the country where you live,
+        including the United States. Those
         countries may have data-protection laws that differ from the laws in
         your jurisdiction. Where applicable, these providers apply their own
         contractual, technical, organizational, and legal safeguards for
